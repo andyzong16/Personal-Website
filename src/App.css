@@ -1,0 +1,79 @@
+.App-Profile-Intro-Row {
+  display: flex;
+  align-items: center; /* vertically center the items */
+  gap: 48px;           /* space between photo and intro */
+  justify-content: center; /* optional: center the whole row */
+  margin-bottom: 24px; /* space below the row */
+}
+
+.App-ProfilePic {
+  width: 240px;
+  height: 240px;
+  border-radius: 5%;
+  object-fit: contain;
+}
+
+.App-Title {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.App-Intro-Text {
+  text-align: left;    /* or center, as you prefer */
+  max-width: 500px;    /* optional: limit width of intro */
+}
+
+.App-Socials {
+  float: left;
+  width: 10px;
+  padding: 3px;
+  display: flex;
+  justify-content: center;
+}
+
+.App-content-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: 10px auto;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  color: black;
+}
+
+.App-Company-Logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.App-Socials {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.Work-Experience {
+  display: flex;
+  justify-content: center; /* or center, or flex-start */
+  gap: 16px; /* space between cards */
+  flex-wrap: wrap; /* allows wrapping on small screens */
+}
+
+.Internship {
+  flex: 1 1 22%; /* grow, shrink, basis: 22% for 4 items with gap */
+  min-width: 200px; /* prevents cards from getting too small */
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  box-sizing: border-box;
+}
+
+.Credits {
+  text-align: center;
+  font-size: 9px;
+  color: #565656;
+}
